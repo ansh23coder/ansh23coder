@@ -13,13 +13,21 @@
 
 ## 🚀 About Me
 
-💻 **Computer Science Engineer** passionate about Python, backend development, and cloud data engineering.
+💻 Computer Science Engineer passionate about Python, backend development, and cloud data engineering.
 
-- 🔭 **Focused on:** Python, SQL, ETL/ELT & Backend APIs
-- ☁️ **Exploring:** Azure, AWS, Databricks, PySpark & Snowflake
+- 🔭 **Focused on:** Python, SQL, ETL/ELT, Data Engineering & Backend APIs
+- ☁️ **Exploring:** AWS, Azure, Databricks, PySpark & Snowflake
 - 🧠 **Problem Solving:** 568+ DSA problems on LeetCode & GeeksforGeeks
 - 📈 **Goal:** Building reliable data pipelines and scalable applications
-- 📍 **Based in:** Bhopal, India
+- 📍 **Location:** Bhopal, India
+
+## 🛠️ Technical Skills
+
+- **Programming & Databases:** Python, SQL, Pandas, NumPy, PostgreSQL, MySQL, MS SQL Server
+- **Data Engineering:** ETL/ELT, Data Pipelines, Data Modeling, Data Warehousing, Data Profiling, Data Quality, Data Validation
+- **Cloud Platforms:** AWS (S3, Lambda, Glue, Athena, RDS, EC2), Azure (Data Factory, Databricks, ADLS Gen2, Synapse Analytics)
+- **Big Data & Analytics:** Apache Spark, PySpark, Power BI, Snowflake, Airflow
+- **Development & Testing:** Git, GitHub, Linux, Docker, Boto3, PyTest, Terraform, REST APIs
 
 
 ---
