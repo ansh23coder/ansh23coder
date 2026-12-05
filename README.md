@@ -1,11 +1,10 @@
-
 <div align="center">
 
 # 👋 Hey, I'm Anupam Sharma!
 
-### ☁️ Aspiring Cloud Data Engineer | 🐍 Python Backend Developer
+### ☁️ Aspiring Cloud Data Engineer | 🐍 Python Developer | 💻 Backend Enthusiast
 
-*Turning data into insights and ideas into scalable solutions.*
+*Transforming data into insights and building scalable, data-driven solutions.*
 
 </div>
 
@@ -13,12 +12,12 @@
 
 ## 🚀 About Me
 
-💻 Computer Science Engineer passionate about Python, backend development, and cloud data engineering.
+💻 I'm a Computer Science Engineer passionate about **Cloud Data Engineering, Python Development, and Backend Technologies**. I enjoy solving problems, building data pipelines, and developing scalable applications.
 
-- 🔭 **Focused on:** Python, SQL, ETL/ELT, Data Engineering & Backend APIs
+- 🔭 **Currently Focused On:** Python, SQL, ETL/ELT Pipelines, Data Engineering & Backend APIs
 - ☁️ **Exploring:** AWS, Azure, Databricks, PySpark & Snowflake
-- 🧠 **Problem Solving:** 568+ DSA problems on LeetCode & GeeksforGeeks
-- 📈 **Goal:** Building reliable data pipelines and scalable applications
+- 🧠 **Problem Solving:** 568+ DSA problems solved on LeetCode & GeeksforGeeks
+- 📈 **Career Goal:** Building reliable data pipelines and scalable cloud-based applications
 - 📍 **Location:** Bhopal, India
 
 ## 🛠️ Technical Skills
