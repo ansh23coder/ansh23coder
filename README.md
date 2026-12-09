@@ -104,137 +104,44 @@
 
 ---
 
-## Python Backend Development
+## 🏆 Achievements & Experience
 
-I enjoy developing backend applications and working with databases, authentication systems, and APIs.
+Competitive Programming
 
-**Development Focus:**
+LeetCode — 411+ Problems Solved
+GeeksforGeeks — 157+ Problems Solved
+HackerRank — 4-Star Problem Solving
 
-- Designing and developing RESTful APIs using Python
-- Building backend applications with Django and exploring FastAPI
-- Implementing authentication and role-based access control
-- Working with relational databases and SQL queries
-- Integrating external APIs and handling JSON data
-- Writing maintainable, modular, and reusable Python code
-- Exploring API testing, performance, and backend architecture
+## Experience
+Data Engineer Intern - Codentrixx Innovation Sol. Pvt. Ltd.
+Web Development Intern — BoostUp Digital
+Graphic Design Team Member — Oriental Group Newsletter
 
----
-
-## Cloud & Data Engineering
-
-My primary career goal is to become a **Cloud Data Engineer**, designing reliable and maintainable data pipelines and analytics solutions.
-
-I'm building my knowledge across the modern data engineering ecosystem.
-
-| Area | Technologies / Concepts |
-|---|---|
-| Programming | Python, SQL |
-| Cloud Platforms | Microsoft Azure, AWS |
-| Data Processing | Pandas, Apache Spark, PySpark |
-| Data Platforms | Databricks, Snowflake |
-| Data Integration | ETL/ELT, Data Pipelines |
-| Data Storage | SQL Databases, Data Lakes, Data Warehouses |
-| Analytics | Power BI, Matplotlib |
-| Architecture | Data Modeling, Data Transformation, Data Quality |
-
-**Current Learning Priorities**
-
-1. Strengthening advanced SQL and Python for data engineering.
-2. Building and understanding ETL/ELT pipelines.
-3. Exploring Azure-based data engineering services.
-4. Developing practical knowledge of Databricks and PySpark.
-5. Understanding data warehousing, dimensional modeling, and pipeline orchestration.
-6. Improving data quality, monitoring, and production troubleshooting skills.
-
----
-
-## Areas of Interest
-
-- Cloud Data Engineering
-- Python Backend Development
-- Data Pipeline Architecture
-- Big Data Processing
-- Database Design & Optimization
-- Cloud Computing
-- Data Analytics & Business Intelligence
-- Problem Solving & Algorithms
-- Software Engineering Best Practices
-
----
-
-## Achievements & Experience
-
-### Competitive Programming
-
-| Platform | Achievement |
-|---|---|
-| [LeetCode](https://leetcode.com/ansh23_coder) | **411+** Problems Solved |
-| [GeeksforGeeks](https://auth.geeksforgeeks.org/user/ansh23_coder) | **157+** Problems Solved |
-| [HackerRank](https://www.hackerrank.com/profile/ansh23_coder) | **4-Star** Problem Solving Rating |
-
-### Professional & Extracurricular Experience
-
-**Web Development Intern — BoostUp Digital**
-
-- Completed a web development internship, gaining exposure to practical development workflows.
-
-**Graphic Designing Team — Oriental Group Newsletter**
-
-- Contributed to graphic design and visual content for the Oriental Group Newsletter.
-
----
-
-## GitHub Activity & Statistics
+### 📊 GitHub Statistics
 
 <div align="center">
 
-  <a href="https://github.com/ansh23coder">
-    <img
-      src="https://ghstats.dev/api/card?username=ansh23coder&theme=tokyonight&hide_border=true"
-      alt="GitHub Profile Statistics"
-      width="49%"
-    />
-  </a>
-  <a href="https://github.com/ansh23coder?tab=repositories">
-    <img
-      src="https://ghstats.dev/api/languages?username=ansh23coder&theme=tokyonight&layout=bar&hide_border=true"
-      alt="Most Used Languages"
-      width="49%"
-    />
-  </a>
-
-</div>
-
----
-
-## Connect With Me
-
-I'm interested in collaborating and exploring opportunities in **Cloud Data Engineering, Python Backend Development, and Software Engineering**.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/anupam-sharma-793134256/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
 <a href="https://github.com/ansh23coder">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://ghstats.dev/api/card?username=ansh23coder&theme=tokyonight&hide_border=true" alt="GitHub Statistics" width="49%"/>
 </a>
-<a href="https://leetcode.com/ansh23_coder">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode"/>
-</a>
-<a href="https://auth.geeksforgeeks.org/user/ansh23_coder">
-  <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
-</a>
-<a href="https://www.hackerrank.com/profile/ansh23_coder">
-  <img src="https://img.shields.io/badge/HackerRank-00EA64?style=flat-square&logo=hackerrank&logoColor=black" alt="HackerRank"/>
+<a href="https://github.com/ansh23coder?tab=repositories">
+<img src="https://ghstats.dev/api/languages?username=ansh23coder&theme=tokyonight&layout=bar&hide_border=true" alt="Most Used Languages" width="49%"/>
 </a>
 
 </div>
 
----
+### 🤝 Connect With Me
+
+Open to opportunities and collaborations in Cloud Data Engineering, Python Development, and Software Engineering.
 
 <div align="center">
 
-**Learning continuously. Building consistently. Growing as a Cloud Data Engineer and Python Developer.**
+![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black) ![GeeksforGeeks](https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white) ![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)
+
+</div>
+
+<div align="center">
+
+Learning continuously. Building consistently. Growing as a Cloud Data Engineer.
 
 </div>
