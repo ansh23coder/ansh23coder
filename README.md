@@ -1,39 +1,23 @@
+
 <div align="center">
 
-# 👋 Hey, I'm Anupam Sharma!
+  <h1>👋 Hi, I'm Anupam Sharma!</h1>
+  <h3>☁️ Data Engineer | 🐍 Python Developer | ⚡ Vibe Coder</h3>
 
-### ☁️ Data Engineer | 🐍 Python Developer | ⚡ Vibe Coder
+  <p>Building data pipelines, cloud solutions & software products.</p>
 
-*Building data pipelines, cloud solutions, and software products that solve real-world problems.*
-
-📍 Bhopal, India · 🎓 B.Tech CSE '26 · 💼 Open to Opportunities
-
-![Profile Views](https://komarev.com/ghpvc/?username=ansh23coder&style=flat-square&color=0e75b6)
+  📍 Bhopal, India | 🎓 B.Tech CSE '26 | 💼 Open to Opportunities
 
 </div>
 
----
 
-## 🚀 About Me
+<h2>🚀 About Me</h2>
 
-I'm a Computer Science Engineering graduate with hands-on internship
-experience in Data Engineering and a strong interest in cloud computing,
-distributed data processing, and Python backend development.
-
-I enjoy building end-to-end data pipelines, designing data models,
-automating workflows, and transforming raw data into meaningful insights.
-
-Beyond Data Engineering, I'm a Vibe Coder who enjoys turning ideas into
-functional software products through AI-assisted development, rapid
-prototyping, and creative problem-solving.
-
-- 🎓 B.Tech CSE — Oriental College of Technology, Bhopal | CGPA: 8.16/10
-- 💼 Experience in Data Engineering, Web Development & Graphic Design
-- ☁️ Interested in Cloud Computing, Big Data & Distributed Systems
-- ⚡ Building independent software products and developer utilities
-- 🤝 Open to job opportunities, collaborations & open-source contributions
-
----
+- 🎓 B.Tech CSE — Oriental College of Technology | CGPA: 8.16
+- 💻 Python, SQL, PySpark, AWS, Azure & Databricks
+- ☁️ Interested in Data Engineering, Cloud & Big Data
+- ⚡ Building software products with AI-assisted development
+- 🤝 Open to opportunities & collaborations
 
 ## 🛠️ Technical Skills & Technology Stack
 
@@ -125,7 +109,7 @@ prototyping, and creative problem-solving.
 ![Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 ![Replit](https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white)
 
----
+
 
 ## 💼 Experience
 
@@ -133,19 +117,15 @@ prototyping, and creative problem-solving.
 - **Web Development Intern** — BoostUp Digital
 - **Graphic Design Team Member** — Oriental Group Newsletter
 
----
-
 ## ⚡ Independent Software Projects
 
 [QuietTake](https://github.com/ansh23coder/quiettake-audio-enhancer) · [Findex](https://github.com/ansh23coder/Findex-Fast-File-Finder) · [Nesti-Notes](https://github.com/ansh23coder/nesti-notes) · [Keyora](https://github.com/ansh23coder/Keyora) · [Nesti-desktop-app](https://github.com/ansh23coder/nesti-desktop-app)
 
----
 
 ## 🏆 Problem Solving & Achievements
 
 **568+ DSA Problems Solved** | LeetCode 411+ · GeeksforGeeks 157+ · HackerRank 4⭐ Problem Solving
 
----
 
 ## 📊 GitHub Statistics
 
@@ -160,7 +140,6 @@ prototyping, and creative problem-solving.
 
 </div>
 
----
 
 ## 🤝 Connect With Me
 
@@ -178,7 +157,6 @@ Python Development, and Software Engineering.
 
 </div>
 
----
 
 <div align="center">
 
